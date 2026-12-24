@@ -120,129 +120,129 @@ The project is built on four open-source foundations. Plugins, editors, dynamic 
 <table width="100%" align="center">
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index"><strong>Online 3D Scene Editor</strong></a><br>
-      <sub>Free source export + secondary development</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20250519/94fbce573ef3a2ba59c1100a08339857.png" alt="Online 3D Scene Editor">
+      <a href="https://www.icegl.cn/tvtstore/digitalHangar.html"><strong>Digital Aircraft Maintenance Hangar</strong></a><br>
+      <sub>Regional jet digital twin with X-ray inspection &amp; tooling</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalHangar.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/6f977d3d7735d933d78dd2777a45817c/1.webp?imageMogr2/thumbnail/480x" alt="Digital Aircraft Maintenance Hangar">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneMachinRoom"><strong>Smart Server Room</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://www.icegl.cn/tvtstore/zoneMachinRoom" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneMachinRoom/preview/index.png" alt="Smart Server Room">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/plugins/zoneFreeScene/freeTvtStack"><strong>Tech Stack Topology</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeTvtStack" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeTvtStack.webp" alt="Tech Stack Topology">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/plugins/zoneFreeScene/freeHYworld"><strong>Hunyuan World</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeHYworld" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeHYworld.webp" alt="Hunyuan World">
+      <a href="https://www.icegl.cn/tvtstore/coalPower.html"><strong>Coal-Fired Power Plant 3D</strong></a><br>
+      <sub>Interactive thermal power plant with cutaway equipment</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/coalPower.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/d6d387840e9a2ef9e6fdada90b653f98/1.webp?imageMogr2/thumbnail/480x" alt="Coal-Fired Power Plant 3D">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneRefiningIndustry"><strong>Refining Smart Factory Visualization</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneRefiningIndustry/#/plugins/zoneRefiningIndustry/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneRefiningIndustry/preview/index.png" alt="Refining Smart Factory Visualization">
+      <a href="https://www.icegl.cn/tvtstore/mineTwin.html"><strong>Large-Scale Mine Digital Twin</strong></a><br>
+      <sub>Open-pit mining operations &amp; underground tunnel roaming</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/mineTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/2fc807f619de3de45894255367fadb0e/1.webp?imageMogr2/thumbnail/480x" alt="Large-Scale Mine Digital Twin">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneOfficeFloor"><strong>Smart Office Space</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneOfficeFloor/#/plugins/zoneOfficeFloor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneOfficeFloor/preview/index.png" alt="Smart Office Space">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneLowAltitudeUAV.html"><strong>UAV Fleet Visualization</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://www.icegl.cn/tvtstore/zoneLowAltitudeUAV.html" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20250813/010ead9fa5b3e69f00ad337b039784eb.png?imageMogr2/thumbnail/600x" alt="UAV Fleet Visualization">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/#zoneFreeScene"><strong>Low-Poly Refinery</strong></a><br>
-      <sub>Free case</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeRefiningIndustry" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeRefiningIndustry.webp" alt="Low-Poly Refinery">
+      <a href="https://www.icegl.cn/tvtstore/oceanRanchTwin.html"><strong>Marine Ranch Digital Twin</strong></a><br>
+      <sub>3D ocean cross-section, net cages &amp; water-quality alerts</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/oceanRanchTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/c83f393c0b118a69ed0e25d96746a522/1.webp?imageMogr2/thumbnail/480x" alt="Marine Ranch Digital Twin">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zonePixelLowMachinRoom"><strong>Low-Poly Server Room</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zonePixelLowMachinRoom/#/plugins/zonePixelLowMachinRoom/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251106/ac894bb3033344fe9ca7534d64a9885d.png?imageMogr2/thumbnail/600x" alt="Low-Poly Server Room">
+      <a href="https://www.icegl.cn/tvtstore/fireGuard.html"><strong>Oil &amp; Gas Fire Drill Simulation</strong></a><br>
+      <sub>Multi-zone fire emergency drill &amp; suppression linkage</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/fireGuard.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/1893c7e7c813d7fa836770beb8626b27/5.webp?imageMogr2/thumbnail/480x" alt="Oil &amp; Gas Fire Drill Simulation">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zonePlasticProducts"><strong>Plastic Products Factory 3D</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zonePlasticProducts/#/plugins/zonePlasticProducts/secondaryCoding" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251119/09534134fd018fe09c18bad0c4565e1d.png?imageMogr2/thumbnail/600x" alt="Plastic Products Factory 3D">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneSmartWarehouse"><strong>Smart Warehouse Management</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneSmartWarehouse/#/plugins/zoneSmartWarehouse/secondaryCoding" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251202/a92bcc26c186fbf65d9851a0c87b05ca.png?imageMogr2/thumbnail/600x" alt="Smart Warehouse Management">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/#zoneFreeScene"><strong>Ocean Shipping Visualization</strong></a><br>
-      <sub>Free case</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeShipSea" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeShipSea.webp" alt="Ocean Shipping Visualization">
+      <a href="https://www.icegl.cn/tvtstore/metroSignal.html"><strong>Metro Signal Smart O&amp;M</strong></a><br>
+      <sub>X-ray train signaling &amp; two-level station diagnostics</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/metroSignal.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/96a6dfba174705e17a2b0a486f21d43a/1.webp?imageMogr2/thumbnail/480x" alt="Metro Signal Smart O&amp;M">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://txwikichart.icegl.cn/#/plugins/txWikiChart/columnar"><strong>Financial Report Analysis 3D Chart</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://txwikichart.icegl.cn/#/plugins/txWikiChart/columnar" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20260610/3170626e1a2e670fb0ee4c6af936c236.png" alt="Financial Report Analysis 3D Chart">
+      <a href="https://www.icegl.cn/tvtstore/bankAnalytics.html"><strong>FinTech &amp; Banking Analytics 3D</strong></a><br>
+      <sub>3D AI chip, cloud nodes &amp; real-time capital flow</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/bankAnalytics.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/84dbee9698d4cc743364a23deb4037f2/1.webp?imageMogr2/thumbnail/480x" alt="FinTech &amp; Banking Analytics 3D">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://animationeditor.icegl.cn/#/plugins/animationEditor/index"><strong>Paramecium Animation Editor</strong></a><br>
-      <sub>Online animation editor</sub><br><br>
-      <a href="https://animationeditor.icegl.cn/#/plugins/animationEditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20260601/a1ed44a8d6573fdb2db8bb44ded6a397.jpg" alt="Paramecium Animation Editor">
+      <a href="https://www.icegl.cn/tvtstore/digitalMapBlock.html"><strong>3D Digital Map Block</strong></a><br>
+      <sub>Rapidly deployable 3D GIS regional map visualization</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalMapBlock.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261210/ea4d30121d5349c9bc02f91e7940ff99.webp?imageMogr2/thumbnail/480x" alt="3D Digital Map Block">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/gisPlaneEditor"><strong>Map Space Editor</strong></a><br>
-      <sub>A GIS editor for projected-map scenes</sub><br><br>
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/gisPlaneEditor/preview/index.png" alt="Map Space Editor">
+      <a href="https://www.icegl.cn/tvtstore/airportHub.html"><strong>Twin-Wing Airport Hub Tour</strong></a><br>
+      <sub>Panoramic terminal roaming &amp; flight zone navigation</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/airportHub.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5e8f60c333f2527e6faa3382a618672e/1.webp?imageMogr2/thumbnail/480x" alt="Twin-Wing Airport Hub Tour">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/index?sceneConfig=多套倾斜摄影3D"><strong>Multi-Set Oblique Photography 3D</strong></a><br>
-      <sub>Project-ready output from the editor</sub><br><br>
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/preview?sceneConfig=多套倾斜摄影3D" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://gisplaneeditor.icegl.cn/plugins/gisPlaneEditor/preview/多套倾斜摄影3D.png" alt="Multi-Set Oblique Photography 3D">
+      <a href="https://www.icegl.cn/tvtstore/superPort.html"><strong>Super Port Container Terminal</strong></a><br>
+      <sub>Vessel berthing, quay cranes &amp; equipment health alerts</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/superPort.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261209/6f88a9a6744f3b627e699a59421f28ed.webp?imageMogr2/thumbnail/480x" alt="Super Port Container Terminal">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/superWindSolar.html"><strong>Wind-Solar-Storage Energy Base</strong></a><br>
+      <sub>240 MW clean energy twin with power flow &amp; 24h forecast</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/superWindSolar.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261210/4100d46d9e089dc855acb18a2f729259.webp?imageMogr2/thumbnail/480x" alt="Wind-Solar-Storage Energy Base">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/cityPulse.html"><strong>City Pulse 3D Traffic Monitor</strong></a><br>
+      <sub>Urban district roaming, live traffic flow &amp; trends</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/cityPulse.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/7f4526ba9a55cc4c9d7def07ee24fcd8/1.webp?imageMogr2/thumbnail/480x" alt="City Pulse 3D Traffic Monitor">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/smartFactoryEnergy.html"><strong>Smart Factory Energy Twin</strong></a><br>
+      <sub>Production line patrol, alarm localization &amp; optimization</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/smartFactoryEnergy.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5d7a44ab540bd8a8d121c874a8d9a882/1.webp?imageMogr2/thumbnail/480x" alt="Smart Factory Energy Twin">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/digitalLogistics.html"><strong>Digital Logistics Sorting Hub</strong></a><br>
+      <sub>7-line parcel sorting, exception review &amp; dispatch flow</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalLogistics.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/a85f8ac11c9126faf9d0f98070b40e61/1.webp?imageMogr2/thumbnail/480x" alt="Digital Logistics Sorting Hub">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/mallPulse.html"><strong>Smart Mall Data Dashboard</strong></a><br>
+      <sub>9-story golden mall 3D cutaway &amp; footfall analytics</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/mallPulse.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5ad51e23e73817c1f609414879941941/1.webp?imageMogr2/thumbnail/480x" alt="Smart Mall Data Dashboard">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/villaTwin.html"><strong>Smart Villa 3D Device Twin</strong></a><br>
+      <sub>Multi-floor residential roaming &amp; smart home linkage</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/villaTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/692dc06b74461af58bffe53c7024ecb3/1.webp?imageMogr2/thumbnail/480x" alt="Smart Villa 3D Device Twin">
       </a>
     </td>
   </tr>
@@ -258,8 +258,7 @@ The project is built on four open-source foundations. Plugins, editors, dynamic 
 
 > Because the project is updated and rebuilt frequently, please clear your browser cache if you encounter access or asset-loading issues.
 
-<a href="https://opensource.icegl.cn"><img src="./preview/p2.gif" alt="three.js tres.js webgl tvt.js"></a>
-<a href="https://opensource.icegl.cn"><img src="./preview/p3.gif" alt="three.js tres.js webgl tvt.js"></a>
+<a href="https://opensource.icegl.cn"><img src="./preview/opensourceCases.gif" alt="three.js tres.js webgl tvt.js"></a>
 
 More demos are available on the preview site.
 
@@ -282,7 +281,6 @@ More demos are available on the preview site.
 | 9 | `yarn pre.build.one` | Single-plugin preview build: build the preview view for one specific example or plugin, keeping only configured dependency plugin assets and removing the rest |
 | 10 | `yarn dev.one [pluginName]` | Standalone plugin debug: routes only include pages declared in the plugin's `config.js`, with `/` rendering the first configured page directly and without the preview navbar or debug overlays (falls back to `.env.predev.one` if omitted) |
 | 11 | `yarn build.one [pluginName]` | Standalone plugin build: bundles only the plugin's configured pages and keeps public assets for the plugin and its `config.require` dependencies for standalone deployment |
-| 12 | `yarn both` | Run `dev` and `pre.dev` at the same time so you can develop your project while comparing against examples and plugins |
 
 > Standalone plugin mode example: `yarn dev.one gaussianSplatting` / `yarn build.one gaussianSplatting` (with npm: `npm run dev.one -- gaussianSplatting`). Pages from `config.js` are mapped to root-level routes: `/` renders the first configured page directly, and other pages are accessible via `/#/<pageName>` (`/#/<group>/<pageName>` for `basic`), with no other unrelated routes.
 

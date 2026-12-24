@@ -117,129 +117,129 @@ TvT.js 与 AI 的结合已经进入内容生产和工程开发两条主线：AI 
 <table width="100%" align="center">
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index"><strong>在线三维场景编辑器</strong></a><br>
-      <sub>免费导出源码 + 二次开发</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20250519/94fbce573ef3a2ba59c1100a08339857.png" alt="在线三维场景编辑器">
+      <a href="https://www.icegl.cn/tvtstore/digitalHangar.html"><strong>航空器数字化机库</strong></a><br>
+      <sub>支线客机数字化维修机库数字孪生与透视巡检</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalHangar.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/6f977d3d7735d933d78dd2777a45817c/1.webp?imageMogr2/thumbnail/480x" alt="航空器数字化机库">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneMachinRoom"><strong>智慧机房</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://www.icegl.cn/tvtstore/zoneMachinRoom" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneMachinRoom/preview/index.png" alt="智慧机房">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/plugins/zoneFreeScene/freeTvtStack"><strong>技术栈拓扑图</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeTvtStack" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeTvtStack.webp" alt="技术栈拓扑图">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/plugins/zoneFreeScene/freeHYworld"><strong>混元世界</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeHYworld" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeHYworld.webp" alt="混元世界">
+      <a href="https://www.icegl.cn/tvtstore/coalPower.html"><strong>燃煤发电站</strong></a><br>
+      <sub>从输煤磨煤到升压并网的三维交互与设备半剖</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/coalPower.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/d6d387840e9a2ef9e6fdada90b653f98/1.webp?imageMogr2/thumbnail/480x" alt="燃煤发电站">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneRefiningIndustry"><strong>炼化智能工厂可视化</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneRefiningIndustry/#/plugins/zoneRefiningIndustry/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneRefiningIndustry/preview/index.png" alt="炼化智能工厂可视化">
+      <a href="https://www.icegl.cn/tvtstore/mineTwin.html"><strong>大型矿山数字孪生平台</strong></a><br>
+      <sub>露天矿区采装运输与井下巷道三维巡检漫游</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/mineTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/2fc807f619de3de45894255367fadb0e/1.webp?imageMogr2/thumbnail/480x" alt="大型矿山数字孪生平台">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneOfficeFloor"><strong>智能办公空间</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneOfficeFloor/#/plugins/zoneOfficeFloor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/zoneOfficeFloor/preview/index.png" alt="智能办公空间">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneLowAltitudeUAV.html"><strong>无人机组可视化</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://www.icegl.cn/tvtstore/zoneLowAltitudeUAV.html" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20250813/010ead9fa5b3e69f00ad337b039784eb.png?imageMogr2/thumbnail/600x" alt="无人机组可视化">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/#zoneFreeScene"><strong>低像素炼油厂</strong></a><br>
-      <sub>免费案例</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeRefiningIndustry" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeRefiningIndustry.webp" alt="低像素炼油厂">
+      <a href="https://www.icegl.cn/tvtstore/oceanRanchTwin.html"><strong>海洋牧场综合管理系统</strong></a><br>
+      <sub>三维海域剖面网箱台账、水质监测与低氧预警</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/oceanRanchTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/c83f393c0b118a69ed0e25d96746a522/1.webp?imageMogr2/thumbnail/480x" alt="海洋牧场综合管理系统">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zonePixelLowMachinRoom"><strong>低像素风格机房</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zonePixelLowMachinRoom/#/plugins/zonePixelLowMachinRoom/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251106/ac894bb3033344fe9ca7534d64a9885d.png?imageMogr2/thumbnail/600x" alt="低像素风格机房">
+      <a href="https://www.icegl.cn/tvtstore/fireGuard.html"><strong>油气场站消防演练</strong></a><br>
+      <sub>油气联合站三维多分区消防演练与灭火系统联动</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/fireGuard.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/1893c7e7c813d7fa836770beb8626b27/5.webp?imageMogr2/thumbnail/480x" alt="油气场站消防演练">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zonePlasticProducts"><strong>塑料制品厂三维</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zonePlasticProducts/#/plugins/zonePlasticProducts/secondaryCoding" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251119/09534134fd018fe09c18bad0c4565e1d.png?imageMogr2/thumbnail/600x" alt="塑料制品厂三维">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/zoneSmartWarehouse"><strong>智能仓储管理</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://oss.icegl.cn/p/zoneSmartWarehouse/#/plugins/zoneSmartWarehouse/secondaryCoding" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20251202/a92bcc26c186fbf65d9851a0c87b05ca.png?imageMogr2/thumbnail/600x" alt="智能仓储管理">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://opensource.icegl.cn/#/#zoneFreeScene"><strong>海洋船运可视化</strong></a><br>
-      <sub>免费案例</sub><br><br>
-      <a href="https://zone3deditor.icegl.cn/#/plugins/zone3Deditor/index?sceneConfig=freeShipSea" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="./public/plugins/zoneFreeScene/preview/freeShipSea.webp" alt="海洋船运可视化">
+      <a href="https://www.icegl.cn/tvtstore/metroSignal.html"><strong>地铁信号智能运维平台</strong></a><br>
+      <sub>透视列车信号设备与双层车站三维运维联动</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/metroSignal.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/96a6dfba174705e17a2b0a486f21d43a/1.webp?imageMogr2/thumbnail/480x" alt="地铁信号智能运维平台">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://txwikichart.icegl.cn/#/plugins/txWikiChart/columnar"><strong>财报分析之三维图</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://txwikichart.icegl.cn/#/plugins/txWikiChart/columnar" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20260610/3170626e1a2e670fb0ee4c6af936c236.png" alt="财报分析之三维图">
+      <a href="https://www.icegl.cn/tvtstore/bankAnalytics.html"><strong>金融银行业务分析大屏</strong></a><br>
+      <sub>三维 AI 芯片、云端节点与资金流动效联动大屏</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/bankAnalytics.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/84dbee9698d4cc743364a23deb4037f2/1.webp?imageMogr2/thumbnail/480x" alt="金融银行业务分析大屏">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://animationeditor.icegl.cn/#/plugins/animationEditor/index"><strong>草履虫动画编辑器</strong></a><br>
-      <sub>在线动画编辑器</sub><br><br>
-      <a href="https://animationeditor.icegl.cn/#/plugins/animationEditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20260601/a1ed44a8d6573fdb2db8bb44ded6a397.jpg" alt="草履虫动画编辑器">
+      <a href="https://www.icegl.cn/tvtstore/digitalMapBlock.html"><strong>数字地图块</strong></a><br>
+      <sub>快速落地的三维 GIS 区域地图块可视化</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalMapBlock.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261210/ea4d30121d5349c9bc02f91e7940ff99.webp?imageMogr2/thumbnail/480x" alt="数字地图块">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://www.icegl.cn/tvtstore/gisPlaneEditor"><strong>地图空间编辑器</strong></a><br>
-      <sub>面向投影地图场景的 GIS 编辑器</sub><br><br>
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/index" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://opensource.icegl.cn/plugins/gisPlaneEditor/preview/index.png" alt="地图空间编辑器">
+      <a href="https://www.icegl.cn/tvtstore/airportHub.html"><strong>双翼空港 · 航站楼导览</strong></a><br>
+      <sub>双翼航站楼交通枢纽全景漫游与航班区域定位</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/airportHub.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5e8f60c333f2527e6faa3382a618672e/1.webp?imageMogr2/thumbnail/480x" alt="双翼空港 · 航站楼导览">
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/index?sceneConfig=多套倾斜摄影3D"><strong>多套倾斜摄影3D</strong></a><br>
-      <sub>编辑器直接落地项目</sub><br><br>
-      <a href="https://gisplaneeditor.icegl.cn/#/plugins/gisPlaneEditor/preview?sceneConfig=多套倾斜摄影3D" style="display:block;">
-        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://gisplaneeditor.icegl.cn/plugins/gisPlaneEditor/preview/多套倾斜摄影3D.png" alt="多套倾斜摄影3D">
+      <a href="https://www.icegl.cn/tvtstore/superPort.html"><strong>超级港口｜集装箱码头三维数字孪生</strong></a><br>
+      <sub>货轮靠泊、岸桥吊箱与设备健康度维保预警</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/superPort.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261209/6f88a9a6744f3b627e699a59421f28ed.webp?imageMogr2/thumbnail/480x" alt="超级港口｜集装箱码头三维数字孪生">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/superWindSolar.html"><strong>风光储智慧能源基地三维数字孪生</strong></a><br>
+      <sub>240 MW 风光储一体化全息扫描与昼夜功率推演</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/superWindSolar.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/20261210/4100d46d9e089dc855acb18a2f729259.webp?imageMogr2/thumbnail/480x" alt="风光储智慧能源基地三维数字孪生">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/cityPulse.html"><strong>城市脉动 · 三维交通监测</strong></a><br>
+      <sub>三维街区多视角漫游、路段车流联动与趋势看板</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/cityPulse.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/7f4526ba9a55cc4c9d7def07ee24fcd8/1.webp?imageMogr2/thumbnail/480x" alt="城市脉动 · 三维交通监测">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/smartFactoryEnergy.html"><strong>智能工厂能源数字孪生</strong></a><br>
+      <sub>产线分区巡览、告警定位与能耗参数寻优</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/smartFactoryEnergy.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5d7a44ab540bd8a8d121c874a8d9a882/1.webp?imageMogr2/thumbnail/480x" alt="智能工厂能源数字孪生">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/digitalLogistics.html"><strong>菜鸟数字物流分拣中心</strong></a><br>
+      <sub>七条分拣线输送、异常复核与入库发运全流程</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/digitalLogistics.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/a85f8ac11c9126faf9d0f98070b40e61/1.webp?imageMogr2/thumbnail/480x" alt="菜鸟数字物流分拣中心">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/mallPulse.html"><strong>智慧商场数据大屏</strong></a><br>
+      <sub>九层金色商场三维剖面与客流经营可视化</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/mallPulse.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/5ad51e23e73817c1f609414879941941/1.webp?imageMogr2/thumbnail/480x" alt="智慧商场数据大屏">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="padding:12px;width:50%;vertical-align:top;">
+      <a href="https://www.icegl.cn/tvtstore/villaTwin.html"><strong>智慧住宅 · 三维设备管理</strong></a><br>
+      <sub>独栋住宅分层漫游与全屋智能设备三维联动</sub><br><br>
+      <a href="https://www.icegl.cn/tvtstore/villaTwin.html" style="display:block;">
+        <img width="480" height="270" style="width:100%;max-width:480px;height:270px;object-fit:cover;" src="https://cdn.index.icegl.cn/uploads/tvt-publish/692dc06b74461af58bffe53c7024ecb3/1.webp?imageMogr2/thumbnail/480x" alt="智慧住宅 · 三维设备管理">
       </a>
     </td>
   </tr>
@@ -247,8 +247,7 @@ TvT.js 与 AI 的结合已经进入内容生产和工程开发两条主线：AI 
 
 > 因项目经常更新编译，如发现访问错误，请清空浏览器缓存。
 
-<a href="https://opensource.icegl.cn"><img src="./preview/p2.gif" alt="three.js tres.js webgl tvt.js"></a>
-<a href="https://opensource.icegl.cn"><img src="./preview/p3.gif" alt="three.js tres.js webgl tvt.js"></a>
+<a href="https://opensource.icegl.cn"><img src="./preview/opensourceCases.gif" alt="three.js tres.js webgl tvt.js"></a>
 
 更多演示请进入预览页面
 
@@ -271,7 +270,6 @@ TvT.js 与 AI 的结合已经进入内容生产和工程开发两条主线：AI 
 | 9 | `yarn pre.build.one` | 单插件预览打包：针对某一个案例 / 插件打包预览页，会根据配置下的依赖插件项保留资源，其余资源删除 |
 | 10 | `yarn dev.one [插件名]` | 单插件独立调试：主路由仅匹配该插件 `config.js` 配置的页面，默认首页 `/` 直接进入第一个配置页，无预览顶栏与调试浮层（不传插件名时回退读取 `.env.predev.one`） |
 | 11 | `yarn build.one [插件名]` | 单插件独立打包：仅打包该插件 `config.js` 配置的页面，并根据 `config.require` 保留对应公共资源，适合直接作为独立项目部署 |
-| 12 | `yarn both` | 同时启动 `dev` 和 `pre.dev`，可以边调试自己的项目，边对照移植样例和插件 |
 
 > 单插件独立模式示例：`yarn dev.one gaussianSplatting`、`yarn build.one gaussianSplatting`（使用 npm 时写作 `npm run dev.one -- gaussianSplatting`）。页面按插件 `config.js` 映射为根级路径，默认 `/` 渲染第一个配置页，其余页面通过 `/#/<pageName>` 访问（`basic` 分组插件为 `/#/<group>/<pageName>`），无其他无关路由。
 
